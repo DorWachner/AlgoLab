@@ -39,7 +39,12 @@ NEG_WORDS = ["miss", "misses", "plunge", "tumble", "slump", "downgrade", "lawsui
 
 class AINews(Strategy):
     key = "ai_news"
-    name = "AI – קורא חדשות ודוחות"
+    @property
+    def name(self):
+        # השם משקף מה באמת רץ: Claude אם יש מפתח API, אחרת ספירת מילים בכותרות
+        if os.environ.get("ANTHROPIC_API_KEY"):
+            return "AI – קורא חדשות ודוחות"
+        return "חדשות – ספירת מילים בכותרות"
     supports_backtest = False
     theory = ("שוק מגיב לאירועים: דוחות שמפתיעים, רגולציה, הנפקות גדולות, משברים. "
               "מודל שפה קורא כל יום את הכותרות האחרונות ונתוני הדוחות של כל מניה ושל השוק, "
