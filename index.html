@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AlgoLab – מעבדת האלגו</title>
+  <link rel="stylesheet" href="css/styles.css?v=1">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" defer></script>
+  <script src="js/app.js?v=1" type="module"></script>
+</head>
+<body>
+  <main>
+    <header class="page-header">
+      <h1>📈 AlgoLab</h1>
+      <p class="subtitle">
+        מסחר על נייר · 100,000$ וירטואליים לכל שיטה ·
+        <span id="updated-at">טוען…</span>
+      </p>
+    </header>
+
+    <section class="card summary-card">
+      <div class="table-scroll">
+        <table class="summary">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>שיטה</th>
+              <th>24 שעות</th>
+              <th>מאז ההתחלה</th>
+              <th>שווי</th>
+            </tr>
+          </thead>
+          <tbody id="summary-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <p id="young-note" class="note" hidden></p>
+
+    <section id="strategies"></section>
+
+    <p class="hint">
+      ההחלטות מתקבלות אחרי סגירת וול סטריט ומבוצעות בפתיחה של יום המסחר הבא, כולל עלות של 0.05% לכל צד.
+      "24 שעות" = השינוי ביום המסחר האחרון. אין כאן כסף אמיתי וזו לא המלצה להשקעה.
+    </p>
+  </main>
+</body>
+</html>

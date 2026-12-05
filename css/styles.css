@@ -1,0 +1,115 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --text: #1c1f2b;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --grid: #eceef2;
+  --accent: #2563eb;
+  --row-hover: #eef2ff;
+  --up: #15803d;
+  --down: #b91c1c;
+  --up-bg: #dcfce7;
+  --down-bg: #fee2e2;
+  --note-bg: #fff8e1;
+  --note-border: #f0dc9a;
+  --series-1: #2a78d6;
+  --benchmark: #9ca3af;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1117;
+    --surface: #181b24;
+    --text: #e5e7eb;
+    --muted: #9ca3af;
+    --border: #2a2f3d;
+    --grid: #252a36;
+    --accent: #60a5fa;
+    --row-hover: #1f2537;
+    --up: #4ade80;
+    --down: #f87171;
+    --up-bg: #12301f;
+    --down-bg: #3f1d1d;
+    --note-bg: #2d2914;
+    --note-border: #5a4f1f;
+    --series-1: #3987e5;
+    --benchmark: #6b7280;
+  }
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+main { max-width: 1100px; margin: 0 auto; padding: 28px 20px 40px; }
+h1 { margin: 0 0 4px; font-size: 26px; }
+h2 { margin: 0; font-size: 18px; }
+.subtitle { color: var(--muted); margin: 0 0 20px; font-size: 14px; }
+.hint { color: var(--muted); font-size: 12px; margin: 20px 0; }
+.note {
+  background: var(--note-bg);
+  border: 1px solid var(--note-border);
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 14px;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+/* Summary table */
+.table-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 11px 14px; text-align: right; border-bottom: 1px solid var(--border); }
+tbody tr:last-child td { border-bottom: none; }
+th { font-size: 13px; color: var(--muted); font-weight: 600; white-space: nowrap; }
+td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.rank { color: var(--muted); width: 36px; }
+.summary tbody tr { cursor: pointer; }
+.summary tbody tr:hover { background: var(--row-hover); }
+.summary tr.benchmark td { color: var(--muted); font-style: italic; }
+
+/* Change pills */
+.pct { font-weight: 700; font-variant-numeric: tabular-nums; direction: ltr; unicode-bidi: isolate; white-space: nowrap; }
+.pct.up { color: var(--up); }
+.pct.down { color: var(--down); }
+.pct.flat { color: var(--muted); }
+
+/* Strategy cards */
+#strategies { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 500px), 1fr)); gap: 16px; margin-top: 20px; }
+.strategy { padding: 18px; scroll-margin-top: 12px; }
+.strategy-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.strategy-head .value { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }
+.stat { border-radius: 10px; padding: 10px 12px; background: var(--bg); }
+.stat.up { background: var(--up-bg); }
+.stat.down { background: var(--down-bg); }
+.stat .label { font-size: 12px; color: var(--muted); }
+.stat .pct { display: block; font-size: 24px; margin-top: 2px; }
+.stat small { color: var(--muted); font-size: 12px; }
+.chart-box { position: relative; height: 210px; }
+.chart-empty { height: 210px; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 14px; text-align: center; padding: 0 20px; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--muted); margin-top: 12px; }
+.holdings { margin-top: 10px; font-size: 14px; }
+.chip { display: inline-block; border: 1px solid var(--border); border-radius: 999px; padding: 2px 10px; margin: 3px 0 3px 4px; font-size: 13px; }
+.chip.short { border-color: var(--down); color: var(--down); }
+details { margin-top: 10px; font-size: 14px; }
+summary { cursor: pointer; color: var(--accent); }
+details p, details ul { color: var(--text); line-height: 1.55; }
+details ul { padding-inline-start: 20px; }
+.trades td { font-size: 13px; padding: 7px 8px; }
+.trades td.reason { white-space: normal; min-width: 160px; color: var(--muted); }
+.ai-box { margin-top: 10px; padding: 10px 12px; border-radius: 10px; background: var(--bg); font-size: 14px; }
+.ai-box b { font-weight: 600; }
+
+@media (max-width: 600px) {
+  main { padding: 18px 12px 32px; }
+  th, td { padding: 9px 8px; }
+  .stat .pct { font-size: 21px; }
+}
