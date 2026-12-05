@@ -1,0 +1,29 @@
+{
+ "strategy": "rsi_reversion",
+ "started": "2026-12-04",
+ "last_date": "2026-12-04",
+ "portfolio": {
+  "cash": 100000.0,
+  "shares": {},
+  "cost_basis": {},
+  "trades": [],
+  "equity": [
+   [
+    "2026-12-04",
+    100000.0,
+    0.0
+   ]
+  ]
+ },
+ "pending": {
+  "weights": {
+   "AAPL": 0.14285714285714285,
+   "MSFT": 0.14285714285714285
+  },
+  "reasons": {
+   "AAPL": "RSI2=4.6 (מכירת יתר) במגמה עולה",
+   "MSFT": "RSI2=1.7 (מכירת יתר) במגמה עולה"
+  },
+  "decided_on": "2026-12-04"
+ }
+}
