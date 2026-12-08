@@ -4,11 +4,20 @@ name: daily-paper-trading
 
 on:
   schedule:
-    - cron: "30 21 * * 1-5"   # UTC
+    # GitHub מעכב לפעמים הרצות מתוזמנות בשעות. לכן יש כמה מועדי גיבוי –
+    # הרצה נוספת באותו יום לא עושה כלום ("אין יום מסחר חדש"), כך שזה בטוח.
+    - cron: "37 21 * * 1-5"   # UTC
+    - cron: "13 23 * * 1-5"
+    - cron: "41 1 * * 2-6"
+    - cron: "19 4 * * 2-6"
   workflow_dispatch: {}        # אפשר גם להריץ ידנית מלשונית Actions
 
 permissions:
   contents: write
+
+concurrency:
+  group: daily-paper-trading
+  cancel-in-progress: false
 
 jobs:
   run:
@@ -30,4 +39,5 @@ jobs:
           git config user.email "algolab-bot@users.noreply.github.com"
           git add state data
           git diff --cached --quiet || git commit -m "daily update $(date -u +%F)"
+          git pull --rebase
           git push
