@@ -32,7 +32,8 @@ class Portfolio:
 
     def weights(self, px: pd.Series) -> dict[str, float]:
         v = self.value(px)
-        return {t: q * float(px[t]) / v for t, q in self.shares.items() if v > 0}
+        return {t: q * float(px[t]) / v for t, q in self.shares.items()
+                if v > 0 and not pd.isna(px.get(t))}
 
     def mark(self, date, px: pd.Series):
         v = self.value(px)

@@ -53,10 +53,22 @@ def load_prices(tickers: list[str], start: str | None = None,
 
     if start is None:
         start = (pd.Timestamp.today() - pd.Timedelta(days=int(config.LIVE_LOOKBACK_DAYS * 1.5))).strftime("%Y-%m-%d")
-    raw = yf.download(tickers, start=start, auto_adjust=True, progress=False, group_by="column")
-    if raw is None or raw.empty:
-        raise RuntimeError("לא התקבלו נתונים מ-Yahoo. בדוק חיבור לאינטרנט / שמות טיקרים.")
-    prices = _from_yf(raw)
+    prices = None
+    for attempt in range(3):
+        raw = yf.download(tickers, start=start, auto_adjust=True, progress=False, group_by="column")
+        if raw is None or raw.empty:
+            missing = list(tickers)
+        else:
+            prices = _from_yf(raw)
+            last = prices.close.ffill().iloc[-1]
+            missing = [t for t in tickers if t not in last.index or pd.isna(last[t])]
+        if not missing:
+            break
+        print(f"חסרים מחירים עבור {missing} – ניסיון {attempt + 1}/3")
+        time.sleep(10 * (attempt + 1))
+    if missing:
+        # לא ממשיכים עם נתונים חלקיים: זה היה מעוות את שווי התיקים ושובר את קובץ האתר
+        raise RuntimeError(f"Yahoo לא החזיר מחירים עבור: {', '.join(missing)}")
     with open(cache, "wb") as f:
         pickle.dump(prices, f)
     return prices

@@ -53,7 +53,7 @@ function summaryRows(data) {
 
 function holdingsHtml(s) {
   const chips = s.holdings.length
-    ? s.holdings.map((h) => `<span class="chip ${h.weight_pct < 0 ? "short" : ""}">${esc(h.ticker)} ${Math.abs(h.weight_pct)}%${h.weight_pct < 0 ? " שורט" : ""}</span>`).join("")
+    ? s.holdings.map((h) => `<span class="chip ${h.weight_pct < 0 ? "short" : ""}">${esc(h.ticker)} ${h.weight_pct == null ? "?" : Math.abs(h.weight_pct) + "%"}${h.weight_pct < 0 ? " שורט" : ""}</span>`).join("")
     : '<span class="chip">מזומן</span>';
   let html = `<div class="holdings"><b>מחזיק:</b> ${chips}</div>`;
   if (s.pending) {
@@ -194,8 +194,12 @@ async function main() {
     render(data);
     window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => render(data));
   } catch (e) {
-    $("#updated-at").textContent = "לא נמצאו נתונים עדיין";
-    $("#strategies").innerHTML = '<p class="note">הקובץ data/dashboard.json עוד לא נוצר. הרץ את ה-Action "daily-paper-trading" פעם אחת.</p>';
+    console.error(e);
+    const notFound = e.message === "404";
+    $("#updated-at").textContent = notFound ? "לא נמצאו נתונים עדיין" : "שגיאה בטעינת הנתונים";
+    $("#strategies").innerHTML = notFound
+      ? '<p class="note">הקובץ data/dashboard.json עוד לא נוצר. הרץ את ה-Action "daily-paper-trading" פעם אחת.</p>'
+      : `<p class="note">לא הצלחתי להציג את הנתונים: ${esc(e.message)}</p>`;
   }
 }
 

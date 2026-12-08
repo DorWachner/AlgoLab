@@ -24,6 +24,17 @@ def _clean(x):
     return round(float(x), 4) if isinstance(x, float) else x
 
 
+def _json_safe(x):
+    """NaN/Infinity אינם JSON תקין – הדפדפן נכשל בקריאת כל הקובץ. הופכים אותם ל-null."""
+    if isinstance(x, dict):
+        return {k: _json_safe(v) for k, v in x.items()}
+    if isinstance(x, (list, tuple)):
+        return [_json_safe(v) for v in x]
+    if isinstance(x, float) and (x != x or x in (float("inf"), float("-inf"))):
+        return None
+    return x
+
+
 def _latest_ai() -> dict | None:
     d = config.STATE_DIR / "news"
     files = sorted(d.glob("*.json")) if d.exists() else []
@@ -51,7 +62,7 @@ def export(prices: Prices) -> dict:
         trades = pf.trades
         m = engine.metrics(engine.equity_series(eq), trades)
         closed = [t for t in trades if "pnl" in t]
-        hold = pf.weights(prices.close.iloc[-1])
+        hold = pf.weights(prices.close.ffill().iloc[-1])
         starts.append(st["started"])
         out["strategies"].append({
             "key": s.key, "name": s.name, "theory": s.theory, "rules": s.rules,
@@ -79,6 +90,6 @@ def export(prices: Prices) -> dict:
             "change_total_pct": _pct(float(c.iloc[-1]), float(c.iloc[0])),
         }
     config.SITE_DATA.parent.mkdir(exist_ok=True)
-    config.SITE_DATA.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
+    config.SITE_DATA.write_text(json.dumps(_json_safe(out), ensure_ascii=False, separators=(",", ":"), allow_nan=False))
     print(f"נתוני האתר נשמרו: {config.SITE_DATA}")
     return out
