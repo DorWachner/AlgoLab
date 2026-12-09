@@ -1,0 +1,843 @@
+{
+ "market": {
+  "score": 0.3,
+  "confidence": 0.4,
+  "reason": "מילות מפתח: 6 חיוביות, 2 שליליות",
+  "key_events": []
+ },
+ "tickers": {
+  "AAPL": {
+   "score": 0.0,
+   "confidence": 0.5,
+   "reason": "מילות מפתח: 1 חיוביות, 1 שליליות"
+  },
+  "MSFT": {
+   "score": 1.0,
+   "confidence": 0.5,
+   "reason": "מילות מפתח: 1 חיוביות, 0 שליליות"
+  },
+  "NVDA": {
+   "score": 0.0,
+   "confidence": 0.5,
+   "reason": "מילות מפתח: 1 חיוביות, 1 שליליות"
+  },
+  "AMZN": {
+   "score": 1.0,
+   "confidence": 0.5,
+   "reason": "מילות מפתח: 1 חיוביות, 0 שליליות"
+  },
+  "GOOGL": {
+   "score": 1.0,
+   "confidence": 0.5,
+   "reason": "מילות מפתח: 2 חיוביות, 0 שליליות"
+  },
+  "META": {
+   "score": -1.0,
+   "confidence": 0.5,
+   "reason": "מילות מפתח: 0 חיוביות, 2 שליליות"
+  },
+  "TSLA": {
+   "score": 0.0,
+   "confidence": 0.5,
+   "reason": "אין כותרות משמעותיות"
+  }
+ },
+ "engine": "keywords",
+ "inputs": {
+  "market": [
+   {
+    "title": "S&P 500 Falls Before Fed Despite Nvidia’s Rebound: Markets Wrap - Bloomberg.com",
+    "source": "Bloomberg.com",
+    "published": "2026-12-09 17:10"
+   },
+   {
+    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
+    "source": "24/7 Wall St.",
+    "published": "2026-12-09 15:18"
+   },
+   {
+    "title": "US Stock Market Today: S&P 500 Futures Slip As Traders Brace For Fed Hike - Yahoo Finance",
+    "source": "Yahoo Finance",
+    "published": "2026-12-09 13:13"
+   },
+   {
+    "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead - Investor's Business Daily",
+    "source": "Investor's Business Daily",
+    "published": "2026-12-09 13:10"
+   },
+   {
+    "title": "S&P 500 Today: What Investors Need to Know as Stock Market Awaits NVIDIA Filing - 24/7 Wall St.",
+    "source": "24/7 Wall St.",
+    "published": "2026-12-09 15:16"
+   },
+   {
+    "title": "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High - Investor's Business Daily",
+    "source": "Investor's Business Daily",
+    "published": "2026-12-08 21:39"
+   },
+   {
+    "title": "Move Over, AI: This Healthcare ETF Has Dwarfed the S&P 500's Return in 2026 - Nasdaq",
+    "source": "Nasdaq",
+    "published": "2026-12-09 16:05"
+   },
+   {
+    "title": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Decline Ahead of Fed Rate Decision — MOD, SNPS, CASY - Benzinga",
+    "source": "Benzinga",
+    "published": "2026-12-09 13:31"
+   },
+   {
+    "title": "Prediction: This Is How the S&P 500 Will Do in 2027 - Nasdaq",
+    "source": "Nasdaq",
+    "published": "2026-12-09 12:20"
+   },
+   {
+    "title": "Born2trade's 2027 market outlook: S&P 500, Nasdaq 100, gold and USD/JPY - Yahoo Finance",
+    "source": "Yahoo Finance",
+    "published": "2026-12-09 13:02"
+   },
+   {
+    "title": "S&P 500 Movers: ADBE, COIN - Nasdaq",
+    "source": "Nasdaq",
+    "published": "2026-12-09 15:16"
+   },
+   {
+    "title": "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut - NBC News",
+    "source": "NBC News",
+    "published": "2026-12-09 13:58"
+   },
+   {
+    "title": "Trump emails Federal Reserve officials to call for lower rates; Fed likely to lift rates Wednesday - AP News",
+    "source": "AP News",
+    "published": "2026-12-09 17:37"
+   },
+   {
+    "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
+    "source": "The New York Times",
+    "published": "2026-12-09 03:57"
+   },
+   {
+    "title": "Fed poised to unveil rate hike, updated policymakers' projections - Reuters",
+    "source": "Reuters",
+    "published": "2026-12-09 16:59"
+   },
+   {
+    "title": "Federal Reserve expected to raise interest rates, ratcheting up inflation fight - ABC News - Breaking News, Latest News and Videos",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "published": "2026-12-09 10:18"
+   },
+   {
+    "title": "Trump directly emailed Federal Reserve board members ahead of rate decision - The Hill",
+    "source": "The Hill",
+    "published": "2026-12-09 13:01"
+   },
+   {
+    "title": "SpaceX and Anthropic Both Went Public in 2026. Here's What History Says Big IPOs Do in the Year After Debut. - Yahoo Finance",
+    "source": "Yahoo Finance",
+    "published": "2026-12-09 15:31"
+   },
+   {
+    "title": "SpaceX and Anthropic led 2026’s IPO boom, and OpenAI could follow in 2027 - Crypto Briefing",
+    "source": "Crypto Briefing",
+    "published": "2026-12-09 15:35"
+   },
+   {
+    "title": "Brockman: OpenAI IPO in 2027 Most Likely, ANT at $83 - shattered.io",
+    "source": "shattered.io",
+    "published": "2026-12-09 02:35"
+   },
+   {
+    "title": "SpaceX and Anthropic Opened the IPO Floodgates. Here Are 3 Tech IPOs to Watch for Next. - The Globe and Mail",
+    "source": "The Globe and Mail",
+    "published": "2026-12-09 15:53"
+   },
+   {
+    "title": "Google’s Top Stories, Searches for 2026: SpaceX IPO, Jensen Huang, Gold Top Financial Terms - Benzinga",
+    "source": "Benzinga",
+    "published": "2026-12-09 16:57"
+   },
+   {
+    "title": "OpenAI’s ‘leader in waiting’ Greg Brockman on going public: 2027 is ‘most likely’ - Fortune",
+    "source": "Fortune",
+    "published": "2026-12-09 00:33"
+   },
+   {
+    "title": "Investors Are Fleeing the Hottest AI Stocks—and the Selloff Is Getting Worse - WSJ",
+    "source": "WSJ",
+    "published": "2026-12-09 11:02"
+   },
+   {
+    "title": "Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says. - Yahoo Finance",
+    "source": "Yahoo Finance",
+    "published": "2026-12-09 11:00"
+   },
+   {
+    "title": "31.4% of Berkshire's Portfolio Is Parked in 3 AI Stocks. Here's the One I'd Buy Today. - Nasdaq",
+    "source": "Nasdaq",
+    "published": "2026-12-09 09:35"
+   },
+   {
+    "title": "Three portfolio plays for investors looking beyond the AI whiplash - Reuters",
+    "source": "Reuters",
+    "published": "2026-12-09 13:23"
+   },
+   {
+    "title": "AI hacking fears lead Wall Street rush into cybersecurity stocks. It's a risky trade - CNBC",
+    "source": "CNBC",
+    "published": "2026-12-09 15:05"
+   }
+  ],
+  "tickers": {
+   "AAPL": {
+    "headlines": [
+     {
+      "title": "Apple's iPhone $250M settlement claim deadline is coming up",
+      "source": "",
+      "published": "2026-12-09 17:01"
+     },
+     {
+      "title": "Apple (AAPL) Is Fast Tracking A HomeView Robot For 2027",
+      "source": "",
+      "published": "2026-12-09 16:10"
+     },
+     {
+      "title": "Apple Could Be Synopsys' Unnamed AI Customer, Says Citi: 'IP Issues Weighing On SNPS Are Behind Us'",
+      "source": "",
+      "published": "2026-12-09 15:15"
+     },
+     {
+      "title": "Apple pushes back against a massive $2 billion regulatory blow",
+      "source": "",
+      "published": "2026-12-09 14:49"
+     },
+     {
+      "title": "Apple Stock Could Be Approaching a Major Turning Point. Here’s My Price Prediction",
+      "source": "",
+      "published": "2026-12-09 14:33"
+     },
+     {
+      "title": "Opinion: Apple Is “Well Past That Limit at Almost 40 Times Forward,” per Craig Moffett. Here’s What It Must Grow",
+      "source": "",
+      "published": "2026-12-09 14:23"
+     },
+     {
+      "title": "AI Smart Glasses Market Forecast to Grow from $2.34 Billion (2026) to $3.64 Billion by 2030, Profiling Meta Platforms, Google, Apple, Samsung & 19 Other Key Players",
+      "source": "",
+      "published": "2026-12-09 14:18"
+     },
+     {
+      "title": "AI-Powered Consumer Wellness Wearable Market Forecast to Grow from $74.52 Billion (2026) to $132.04 Billion by 2030, Profiling Apple, Google, Samsung, Oura & 20 Other Key Players",
+      "source": "",
+      "published": "2026-12-09 14:17"
+     },
+     {
+      "title": "AI Sleep Tech and Predictive Health Wearables Market Forecast to Grow from $3.92 Billion (2026) to $7.73 Billion by 2030, Profiling Apple, Samsung, Oura, ResMed & 22 Other Key Players",
+      "source": "",
+      "published": "2026-12-09 14:16"
+     },
+     {
+      "title": "Apple Turns on Spotify to Fight $2 Billion EU Fine",
+      "source": "",
+      "published": "2026-12-09 14:11"
+     },
+     {
+      "title": "CFOs Talk Up AI Agents but Stay Quiet on Job Cuts, Datarails Study Finds",
+      "source": "",
+      "published": "2026-12-09 13:00"
+     },
+     {
+      "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
+      "source": "",
+      "published": "2026-12-09 15:40"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-01-28",
+     "recent_reports": [
+      {
+       "date": "2026-11-02",
+       "eps_estimate": 1.98,
+       "eps_reported": 2.1,
+       "surprise_pct": 5.8
+      },
+      {
+       "date": "2026-07-30",
+       "eps_estimate": 1.89,
+       "eps_reported": 2.02,
+       "surprise_pct": 6.74
+      },
+      {
+       "date": "2026-04-30",
+       "eps_estimate": 1.94,
+       "eps_reported": 2.01,
+       "surprise_pct": 3.46
+      },
+      {
+       "date": "2026-01-29",
+       "eps_estimate": 2.67,
+       "eps_reported": 2.84,
+       "surprise_pct": 6.25
+      }
+     ]
+    }
+   },
+   "MSFT": {
+    "headlines": [
+     {
+      "title": "Microsoft President Issues Stark AI Warning for 2027",
+      "source": "",
+      "published": "2026-12-09 17:06"
+     },
+     {
+      "title": "Generative AI in Education Curriculum Design and Adaptive Learning Systems Market 2026-2031 Featuring Profiles of Microsoft, Google, Pearson, Anthropic, Coursera & 14 Other Key Players",
+      "source": "",
+      "published": "2026-12-09 16:02"
+     },
+     {
+      "title": "Canada Digital Transformation Market Report 2026-2035: Sovereign AI and Cloud Investment Drive Demand, Profiling CGI, OpenText, TELUS, Microsoft, Bell Canada & Other Key Players",
+      "source": "",
+      "published": "2026-12-09 15:44"
+     },
+     {
+      "title": "Inspired Capital Warns of 'Catastrophic Losses' in AI",
+      "source": "",
+      "published": "2026-12-09 14:46"
+     },
+     {
+      "title": "AI in Tourism - Global Strategic Business Report 2026: Capitalize on a 5.5X Surge to US$19.7 Billion by 2032 as Amazon Web Services, Microsoft, NVIDIA and IBM Battle for Share",
+      "source": "",
+      "published": "2026-12-09 14:44"
+     },
+     {
+      "title": "Tigress Financial Raises Its Microsoft Target to $710. Is It Still Too Low?",
+      "source": "",
+      "published": "2026-12-09 14:36"
+     },
+     {
+      "title": "AI Processors Market Forecast to Grow from $13.5 Billion (2025) to $35.0 Billion by 2032, Profiling AMD, Google, Amazon Web Services, Intel, Microsoft & Other Key Players",
+      "source": "",
+      "published": "2026-12-09 14:36"
+     },
+     {
+      "title": "Healthcare Smart Contracts Market Forecast to Grow from $2.8 Billion (2025) to $11.3 Billion by 2032, Profiling IBM, Microsoft, burstIQ, Medicalchain, Hedera Hashgraph & 5 Other Key Players",
+      "source": "",
+      "published": "2026-12-09 14:35"
+     },
+     {
+      "title": "Text-to-Speech Market Forecast to Grow from $2.2 Billion (2025) to $5.8 Billion by 2032, Profiling Microsoft, ReadSpeaker, Acapela Group, CereProc & 6 Other Key Players",
+      "source": "",
+      "published": "2026-12-09 14:33"
+     },
+     {
+      "title": "‘Very Glad to See’ New AI Safety Bills, Says Anthropic CEO Dario Amodei. Anthropic Is Up 3%. Here’s What It Means for a 65-Year-Old With $150,000 in the Stock",
+      "source": "",
+      "published": "2026-12-09 16:53"
+     },
+     {
+      "title": "Dell Has a $5.8 Billion IREN Order as Bloomberg Sees Neoclouds “Taper Off Sharply”",
+      "source": "",
+      "published": "2026-12-09 15:36"
+     },
+     {
+      "title": "Apple Stock Could Be Approaching a Major Turning Point. Here’s My Price Prediction",
+      "source": "",
+      "published": "2026-12-09 14:33"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-01-27",
+     "recent_reports": [
+      {
+       "date": "2026-10-28",
+       "eps_estimate": 4.72,
+       "eps_reported": 4.89,
+       "surprise_pct": 3.59
+      },
+      {
+       "date": "2026-07-29",
+       "eps_estimate": 4.24,
+       "eps_reported": 4.74,
+       "surprise_pct": 11.81
+      },
+      {
+       "date": "2026-04-29",
+       "eps_estimate": 4.07,
+       "eps_reported": 4.27,
+       "surprise_pct": 4.85
+      },
+      {
+       "date": "2026-01-28",
+       "eps_estimate": 3.92,
+       "eps_reported": 4.14,
+       "surprise_pct": 5.69
+      }
+     ]
+    }
+   },
+   "NVDA": {
+    "headlines": [
+     {
+      "title": "Update: US Equity Indexes Retreat Ahead of Fed's Policy Announcements, Nvidia's Quarterly Filing",
+      "source": "",
+      "published": "2026-12-09 17:44"
+     },
+     {
+      "title": "Andy Jassy Calls AI a \"Once-in-a-Lifetime\" Opportunity. Is This \"Magnificent Seven\" Stock a Buy?",
+      "source": "",
+      "published": "2026-12-09 17:20"
+     },
+     {
+      "title": "Veteran Economist Drops Surprising Verdict on Nvidia Stock",
+      "source": "",
+      "published": "2026-12-09 17:18"
+     },
+     {
+      "title": "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market",
+      "source": "",
+      "published": "2026-12-09 17:09"
+     },
+     {
+      "title": "Top Midday Stories: Nvidia Reportedly on Track to File 10-Q by Wednesday Deadline; Apollo Shuffles Asset Management Leadership",
+      "source": "",
+      "published": "2026-12-09 17:03"
+     },
+     {
+      "title": "The Best 3 Consumer Stocks to Buy Before the End of the Year",
+      "source": "",
+      "published": "2026-12-09 17:02"
+     },
+     {
+      "title": "Jensen Huang’s Net Worth: Where It Stands After Dramatic Exit and Return to Nvidia",
+      "source": "",
+      "published": "2026-12-09 17:00"
+     },
+     {
+      "title": "Starbucks Stock Just Hit a 20-Month High. Is Wall Street Getting Ahead of Itself?",
+      "source": "",
+      "published": "2026-12-09 17:44"
+     },
+     {
+      "title": "Eli Lilly Is Near a Record High. Novo Nordisk Is Down 70%. Here's My Honest Take on Both",
+      "source": "",
+      "published": "2026-12-09 17:44"
+     },
+     {
+      "title": "Lasertec Stocks Fall 3.63% in Tokyo Chip Selloff Despite New Inspection Tools",
+      "source": "",
+      "published": "2026-12-09 17:26"
+     },
+     {
+      "title": "Fed Meeting: Get Ready For S&P 500 Whiplash. Here's Why. (Live Coverage)",
+      "source": "",
+      "published": "2026-12-09 17:17"
+     },
+     {
+      "title": "Super Micro stock rebounds after company addresses DOJ scrutiny",
+      "source": "",
+      "published": "2026-12-09 17:05"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-02-24",
+     "recent_reports": [
+      {
+       "date": "2026-11-17",
+       "eps_estimate": 2.48,
+       "eps_reported": 2.68,
+       "surprise_pct": 8.28
+      },
+      {
+       "date": "2026-08-26",
+       "eps_estimate": 2.09,
+       "eps_reported": 2.22,
+       "surprise_pct": 6.16
+      },
+      {
+       "date": "2026-05-20",
+       "eps_estimate": 1.77,
+       "eps_reported": 1.87,
+       "surprise_pct": 5.54
+      },
+      {
+       "date": "2026-02-25",
+       "eps_estimate": 1.54,
+       "eps_reported": 1.62,
+       "surprise_pct": 5.32
+      }
+     ]
+    }
+   },
+   "AMZN": {
+    "headlines": [
+     {
+      "title": "Bullish Trade Offers Upside Exposure To Rising Amazon Stock",
+      "source": "",
+      "published": "2026-12-09 17:09"
+     },
+     {
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "source": "",
+      "published": "2026-12-09 17:00"
+     },
+     {
+      "title": "25% Upside for Amazon? Stifel Thinks So, and Here’s How",
+      "source": "",
+      "published": "2026-12-09 16:50"
+     },
+     {
+      "title": "This Stock Could Be a Much Bigger Business by 2030",
+      "source": "",
+      "published": "2026-12-09 16:33"
+     },
+     {
+      "title": "FINTECH.TV Expands Global Financial News Distribution with Launch on Amazon Fire TV",
+      "source": "",
+      "published": "2026-12-09 16:15"
+     },
+     {
+      "title": "How Can ETFs Cushion Amazon Risk After New EU Cloud Rules?",
+      "source": "",
+      "published": "2026-12-09 16:11"
+     },
+     {
+      "title": "Jeff Bezos ends a decades-long streak at Blue Origin",
+      "source": "",
+      "published": "2026-12-09 16:07"
+     },
+     {
+      "title": "Why Amazon Stock Hinges On A $578 Billion Backlog",
+      "source": "",
+      "published": "2026-12-09 16:05"
+     },
+     {
+      "title": "Amazon Stock at $300, $350 or $400: What Would Your Investment Be Worth?",
+      "source": "",
+      "published": "2026-12-09 15:03"
+     },
+     {
+      "title": "Amazon ups bet on creators with multiyear Kai Cenat content, ads deal",
+      "source": "",
+      "published": "2026-12-09 14:49"
+     },
+     {
+      "title": "IBM and AWS Establish Joint Transformation Group Focused on Enterprise AI and Post-Quantum Security",
+      "source": "",
+      "published": "2026-12-09 14:37"
+     },
+     {
+      "title": "Andy Jassy Calls AI a \"Once-in-a-Lifetime\" Opportunity. Is This \"Magnificent Seven\" Stock a Buy?",
+      "source": "",
+      "published": "2026-12-09 17:20"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-02-04",
+     "recent_reports": [
+      {
+       "date": "2026-10-29",
+       "eps_estimate": 1.96,
+       "eps_reported": 1.89,
+       "surprise_pct": -3.47
+      },
+      {
+       "date": "2026-07-30",
+       "eps_estimate": 1.82,
+       "eps_reported": 5.75,
+       "surprise_pct": 215.14
+      },
+      {
+       "date": "2026-04-29",
+       "eps_estimate": 1.65,
+       "eps_reported": 2.78,
+       "surprise_pct": 68.18
+      },
+      {
+       "date": "2026-02-05",
+       "eps_estimate": 1.95,
+       "eps_reported": 1.95,
+       "surprise_pct": 0.22
+      }
+     ]
+    }
+   },
+   "GOOGL": {
+    "headlines": [
+     {
+      "title": "Stock Market Today: Nasdaq Turns Red As Fed's Policy Comments Loom; Bitcoin Jumps On Google News (Live Coverage)",
+      "source": "",
+      "published": "2026-12-09 17:50"
+     },
+     {
+      "title": "Veteran Economist Drops Surprising Verdict on Nvidia Stock",
+      "source": "",
+      "published": "2026-12-09 17:18"
+     },
+     {
+      "title": "Google's Quantum Computing Bet Just Took a Commercial Turn",
+      "source": "",
+      "published": "2026-12-09 17:17"
+     },
+     {
+      "title": "The AI Boom Could Face a Fed Problem",
+      "source": "",
+      "published": "2026-12-09 17:12"
+     },
+     {
+      "title": "Google Quantum Computing Push Advances With MIT Deal. IBM On Deck.",
+      "source": "",
+      "published": "2026-12-09 17:09"
+     },
+     {
+      "title": "Google’s 21-second Bitcoin hack warning comes with a catch",
+      "source": "",
+      "published": "2026-12-09 17:01"
+     },
+     {
+      "title": "Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist",
+      "source": "",
+      "published": "2026-12-09 16:59"
+     },
+     {
+      "title": "New setback for Google as Belgium data centre permit rejected",
+      "source": "",
+      "published": "2026-12-09 16:32"
+     },
+     {
+      "title": "Exclusive: dLocal CEO on payment economics, sustaining growth and what’s next",
+      "source": "",
+      "published": "2026-12-09 16:16"
+     },
+     {
+      "title": "Google DeepMind's Eusebe Says Humanity Is at Core of AI",
+      "source": "",
+      "published": "2026-12-09 16:02"
+     },
+     {
+      "title": "Generative AI in Education Curriculum Design and Adaptive Learning Systems Market 2026-2031 Featuring Profiles of Microsoft, Google, Pearson, Anthropic, Coursera & 14 Other Key Players",
+      "source": "",
+      "published": "2026-12-09 16:02"
+     },
+     {
+      "title": "Big Tech Can’t Quit Broadcom—It’s Paying $100 Billion to Stay Locked In",
+      "source": "",
+      "published": "2026-12-09 15:45"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-02-03",
+     "recent_reports": [
+      {
+       "date": "2026-10-28",
+       "eps_estimate": 3.01,
+       "eps_reported": 2.12,
+       "surprise_pct": -29.54
+      },
+      {
+       "date": "2026-07-22",
+       "eps_estimate": 2.9,
+       "eps_reported": 9.11,
+       "surprise_pct": 214.23
+      },
+      {
+       "date": "2026-04-29",
+       "eps_estimate": 2.67,
+       "eps_reported": 5.11,
+       "surprise_pct": 91.59
+      },
+      {
+       "date": "2026-02-04",
+       "eps_estimate": 2.64,
+       "eps_reported": 2.82,
+       "surprise_pct": 7.01
+      }
+     ]
+    }
+   },
+   "META": {
+    "headlines": [
+     {
+      "title": "UK’s Competition Authority Is Investigating Meta For Blocking Rival AI Bots",
+      "source": "",
+      "published": "2026-12-09 17:31"
+     },
+     {
+      "title": "Meta Gets Unwelcome Legal Verdict From European Court",
+      "source": "",
+      "published": "2026-12-09 17:22"
+     },
+     {
+      "title": "If Meta Sells New Shares, What Happens To Your Meta Stock?",
+      "source": "",
+      "published": "2026-12-09 17:04"
+     },
+     {
+      "title": "Meta draws UK antitrust scrutiny after curbing rival AI tools on WhatsApp",
+      "source": "",
+      "published": "2026-12-09 16:50"
+     },
+     {
+      "title": "Could Meta Actually Climb 16%? Or Is Stifel Totally Wrong?",
+      "source": "",
+      "published": "2026-12-09 15:51"
+     },
+     {
+      "title": "Meta and OpenAI Are Buying Their Way Into the Software Development Business. What Do They See Coming?",
+      "source": "",
+      "published": "2026-12-09 15:15"
+     },
+     {
+      "title": "2 \"Magnificent Seven\" Stocks to Buy Hand Over Fist Heading Into 2027",
+      "source": "",
+      "published": "2026-12-09 14:27"
+     },
+     {
+      "title": "AI Smart Glasses Market Forecast to Grow from $2.34 Billion (2026) to $3.64 Billion by 2030, Profiling Meta Platforms, Google, Apple, Samsung & 19 Other Key Players",
+      "source": "",
+      "published": "2026-12-09 14:18"
+     },
+     {
+      "title": "Meta Platforms (META) Adds Nordic Shopping Data, Is The Stock Trading At A Premium?",
+      "source": "",
+      "published": "2026-12-09 14:13"
+     },
+     {
+      "title": "Check Point Software Announces the Appointment of Guy Rosen to its Board of Directors",
+      "source": "",
+      "published": "2026-12-09 14:01"
+     },
+     {
+      "title": "Ollie's: 3 Key Takeaways for Long-Term Investors",
+      "source": "",
+      "published": "2026-12-09 12:59"
+     },
+     {
+      "title": "Some Banks Want Out of $18 Billion Oracle Data Center Loans. AMD Has a 50,000-GPU Problem",
+      "source": "",
+      "published": "2026-12-09 15:21"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-01-27",
+     "recent_reports": [
+      {
+       "date": "2026-10-21",
+       "eps_estimate": 5.42,
+       "eps_reported": 3.83,
+       "surprise_pct": -29.33
+      },
+      {
+       "date": "2026-07-29",
+       "eps_estimate": 7.22,
+       "eps_reported": 6.18,
+       "surprise_pct": -14.42
+      },
+      {
+       "date": "2026-04-29",
+       "eps_estimate": 6.82,
+       "eps_reported": 7.31,
+       "surprise_pct": 7.2
+      },
+      {
+       "date": "2026-01-28",
+       "eps_estimate": 8.22,
+       "eps_reported": 8.88,
+       "surprise_pct": 8.0
+      }
+     ]
+    }
+   },
+   "TSLA": {
+    "headlines": [
+     {
+      "title": "Rivian takes aim at Tesla FSD with new 'Point-to-Point' self-driving",
+      "source": "",
+      "published": "2026-12-09 15:39"
+     },
+     {
+      "title": "Germany Sees ‘Good Chance’ Of EU Greenlight On Tesla Assisted Driving In ‘Few Days’, Ahead Of Musk’s Timeline Before Q1 2027",
+      "source": "",
+      "published": "2026-12-09 17:37"
+     },
+     {
+      "title": "Musk Says FSD “Truly Shines” at Its “Third Significant Point Release.” So Should FSD 15 Buyers Wait?",
+      "source": "",
+      "published": "2026-12-09 17:07"
+     },
+     {
+      "title": "Tesla Stock Slides Again. The SpaceX Merger Dream Is Dead",
+      "source": "",
+      "published": "2026-12-09 16:34"
+     },
+     {
+      "title": "No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says",
+      "source": "",
+      "published": "2026-12-09 15:41"
+     },
+     {
+      "title": "Opinion: “Tesla FSD Is Now Superhuman,” and People Don’t Appreciate It Yet, per a Sequoia Partner",
+      "source": "",
+      "published": "2026-12-09 15:26"
+     },
+     {
+      "title": "What Is Tesla (TSLA) Signaling With Megapack Demand Surging And Its Battery Chief Leaving?",
+      "source": "",
+      "published": "2026-12-09 15:09"
+     },
+     {
+      "title": "Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn'",
+      "source": "",
+      "published": "2026-12-09 14:41"
+     },
+     {
+      "title": "Elon Musk Must Wait Until June to Sell SpaceX Shares, but Tesla’s $2.9 Billion Stake Unlocks This Month. SpaceX Is Down 2% as BNP Paribas Exane Sees 25% Downside",
+      "source": "",
+      "published": "2026-12-09 14:06"
+     },
+     {
+      "title": "The SpaceX-Tesla Merger Is Off. Is That Good or Bad News for Tesla Investors?",
+      "source": "",
+      "published": "2026-12-09 14:04"
+     },
+     {
+      "title": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
+      "source": "",
+      "published": "2026-12-09 14:00"
+     },
+     {
+      "title": "LatentWorlds Raises $31M Seed to Build the Modern Data Infrastructure Stack for Physical AI",
+      "source": "",
+      "published": "2026-12-09 14:00"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-01-27",
+     "recent_reports": [
+      {
+       "date": "2026-10-21",
+       "eps_estimate": 0.45,
+       "eps_reported": 0.48,
+       "surprise_pct": 6.4
+      },
+      {
+       "date": "2026-07-22",
+       "eps_estimate": 0.54,
+       "eps_reported": 0.33,
+       "surprise_pct": -39.15
+      },
+      {
+       "date": "2026-04-22",
+       "eps_estimate": 0.35,
+       "eps_reported": 0.41,
+       "surprise_pct": 17.15
+      },
+      {
+       "date": "2026-01-28",
+       "eps_estimate": 0.45,
+       "eps_reported": 0.5,
+       "surprise_pct": 10.96
+      }
+     ]
+    }
+   }
+  }
+ }
+}
