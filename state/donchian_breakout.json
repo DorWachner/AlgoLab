@@ -1,7 +1,7 @@
 {
  "strategy": "donchian_breakout",
  "started": "2026-12-04",
- "last_date": "2026-12-11",
+ "last_date": "2026-12-14",
  "portfolio": {
   "cash": 100000.0,
   "shares": {},
@@ -37,12 +37,17 @@
     "2026-12-11",
     100000.0,
     0.0
+   ],
+   [
+    "2026-12-14",
+    100000.0,
+    0.0
    ]
   ]
  },
  "pending": {
   "weights": {},
   "reasons": {},
-  "decided_on": "2026-12-11"
+  "decided_on": "2026-12-14"
  }
 }
