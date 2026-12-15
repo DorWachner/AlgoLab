@@ -1,0 +1,823 @@
+{
+ "market": {
+  "score": 0.6,
+  "confidence": 0.4,
+  "reason": "מילות מפתח: 9 חיוביות, 0 שליליות",
+  "key_events": []
+ },
+ "tickers": {
+  "AAPL": {
+   "score": -1.0,
+   "confidence": 0.5,
+   "reason": "מילות מפתח: 0 חיוביות, 2 שליליות"
+  },
+  "MSFT": {
+   "score": -1.0,
+   "confidence": 0.5,
+   "reason": "מילות מפתח: 0 חיוביות, 1 שליליות"
+  },
+  "NVDA": {
+   "score": 0.0,
+   "confidence": 0.5,
+   "reason": "אין כותרות משמעותיות"
+  },
+  "AMZN": {
+   "score": 1.0,
+   "confidence": 0.5,
+   "reason": "מילות מפתח: 2 חיוביות, 0 שליליות"
+  },
+  "GOOGL": {
+   "score": 1.0,
+   "confidence": 0.5,
+   "reason": "מילות מפתח: 2 חיוביות, 0 שליליות"
+  },
+  "META": {
+   "score": 0.6,
+   "confidence": 0.5,
+   "reason": "מילות מפתח: 4 חיוביות, 1 שליליות"
+  },
+  "TSLA": {
+   "score": 1.0,
+   "confidence": 0.5,
+   "reason": "מילות מפתח: 3 חיוביות, 0 שליליות"
+  }
+ },
+ "engine": "keywords",
+ "inputs": {
+  "market": [
+   {
+    "title": "The Stock Market Is on Track to Do Something This Quarter That Happened in Only 4 Others in the Last 23 Years. History Says What Happened Next. - Nasdaq",
+    "source": "Nasdaq",
+    "published": "2026-12-15 09:03"
+   },
+   {
+    "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings - Investor's Business Daily",
+    "source": "Investor's Business Daily",
+    "published": "2026-12-15 03:26"
+   },
+   {
+    "title": "The S&P 500 Just Did Something for the First Time in 7 Months. History Says This Will Happen Before 2027 - Nasdaq",
+    "source": "Nasdaq",
+    "published": "2026-12-14 09:22"
+   },
+   {
+    "title": "Meet Under-the-Radar Biotech Stock That Has More Than Doubled the S&P 500's Return in 2026 - Nasdaq",
+    "source": "Nasdaq",
+    "published": "2026-12-15 12:45"
+   },
+   {
+    "title": "Prediction: NXP Semiconductors Will Be One of the S&P 500's Best Stocks of 2027. Here's Why It's a Buy Before the End of the Year. - Nasdaq",
+    "source": "Nasdaq",
+    "published": "2026-12-14 23:30"
+   },
+   {
+    "title": "Netflix Stock Jumped in a Week When the S&P 500 Sank. History Says What Came Next the Other 6 Times It Happened. - Nasdaq",
+    "source": "Nasdaq",
+    "published": "2026-12-14 22:54"
+   },
+   {
+    "title": "The Federal Reserve's December Interest Rate Hike Is Bad News for This Popular Vanguard ETF - The Motley Fool",
+    "source": "The Motley Fool",
+    "published": "2026-12-15 12:12"
+   },
+   {
+    "title": "The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here’s What History Says Happens Next. - Nasdaq",
+    "source": "Nasdaq",
+    "published": "2026-12-15 09:55"
+   },
+   {
+    "title": "The Federal Reserve’s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
+    "source": "Atlantic Council",
+    "published": "2026-12-13 18:22"
+   },
+   {
+    "title": "Trump’s False, Unsupported Claims About Interest Rates - FactCheck.org",
+    "source": "FactCheck.org",
+    "published": "2026-12-14 23:19"
+   },
+   {
+    "title": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh - WSJ",
+    "source": "WSJ",
+    "published": "2026-12-15 05:53"
+   },
+   {
+    "title": "The Fed raised interest rates for the second time this year. Here's what it could mean for your credit card debt - CNBC",
+    "source": "CNBC",
+    "published": "2026-12-15 04:03"
+   },
+   {
+    "title": "Prism’s IPO Draws a Bid Tied to Motel 6’s Biggest Franchisee - Skift",
+    "source": "Skift",
+    "published": "2026-12-15 07:02"
+   },
+   {
+    "title": "SpaceX and Anthropic Mask a Tough Year for IPOs - www.trendingtopics.eu",
+    "source": "www.trendingtopics.eu",
+    "published": "2026-12-15 12:43"
+   },
+   {
+    "title": "Anthropic vs SpaceX: Which IPO Is the One to Own in 2027 and Beyond - Yahoo Finance",
+    "source": "Yahoo Finance",
+    "published": "2026-12-15 01:20"
+   },
+   {
+    "title": "Buy Anthropic Near $121 (With a $95 Dip-Buy Zone): A 3-Year Plan for Wall Street’s Biggest IPO - 24/7 Wall St.",
+    "source": "24/7 Wall St.",
+    "published": "2026-12-14 17:45"
+   },
+   {
+    "title": "U.S. IPO Proceeds Hit Record ₩342.9 Trillion (approximately $258 Billion), With Anthropic, SpaceX and SK Hynix Taking 80% - BigGo Finance",
+    "source": "BigGo Finance",
+    "published": "2026-12-15 01:55"
+   },
+   {
+    "title": "Anthropic Shares Drop on Lockup Jitters, New OpenAI Model - Bloomberg.com",
+    "source": "Bloomberg.com",
+    "published": "2026-12-14 09:21"
+   },
+   {
+    "title": "European shares retreat, US futures attempt rebound ahead of inflation data - Reuters",
+    "source": "Reuters",
+    "published": "2026-12-15 13:20"
+   },
+   {
+    "title": "4 Artificial Intelligence (AI) Stocks Billionaires Are Buying Heading Into 2027 - The Motley Fool",
+    "source": "The Motley Fool",
+    "published": "2026-12-15 13:30"
+   },
+   {
+    "title": "30.8% of Berkshire Hathaway's $342 Billion Portfolio Is Parked in 2 Artificial Intelligence (AI) Stocks - Nasdaq",
+    "source": "Nasdaq",
+    "published": "2026-12-15 10:39"
+   },
+   {
+    "title": "Energy Stocks Rally, AI Stocks Diverge—Where Are 2027's Opportunities? - Moomoo",
+    "source": "Moomoo",
+    "published": "2026-12-15 09:01"
+   },
+   {
+    "title": "Why It’s a Big Day for Anthropic Stock—and the AI Trade - Barron's",
+    "source": "Barron's",
+    "published": "2026-12-15 14:49"
+   },
+   {
+    "title": "Rathbones’ Thomson: Why I’ve Sold Out of Nvidia and Invested Elsewhere - Morningstar",
+    "source": "Morningstar",
+    "published": "2026-12-15 13:06"
+   }
+  ],
+  "tickers": {
+   "AAPL": {
+    "headlines": [
+     {
+      "title": "Apple Has $137 Billion It Doesn’t Need",
+      "source": "",
+      "published": "2026-12-15 14:58"
+     },
+     {
+      "title": "Today’s 63-Year-Olds Hold More Stock Than Pre-Retirees Did Before the 2008 Crash",
+      "source": "",
+      "published": "2026-12-15 14:22"
+     },
+     {
+      "title": "What Citi Sees in Apple (AAPL) Amid Smartphone Market Pressure",
+      "source": "",
+      "published": "2026-12-15 14:15"
+     },
+     {
+      "title": "Apple Begins Shipping Mac Mini Computers Assembled at Houston Manufacturing Facility",
+      "source": "",
+      "published": "2026-12-15 13:24"
+     },
+     {
+      "title": "Apple Plans Over $60B In Texas Investments Through 2028 As Houston Manufacturing Expands",
+      "source": "",
+      "published": "2026-12-15 13:05"
+     },
+     {
+      "title": "About “20% of Consumers” Will Reach AI Through an Apple Device, per Dan Ives. Anthropic and Meta Want That Spot",
+      "source": "",
+      "published": "2026-12-15 12:51"
+     },
+     {
+      "title": "Apple Just Had Its Best Fiscal Year Ever and Still Yields Only 0.32%",
+      "source": "",
+      "published": "2026-12-15 12:47"
+     },
+     {
+      "title": "‘Hundred-year flood’: Tim Cook said he has never seen a price shock like this — Elon Musk agrees. Protect your wealth",
+      "source": "",
+      "published": "2026-12-15 12:45"
+     },
+     {
+      "title": "Microsoft Stock Hits Its Lowest Since July After a Second Outage in 2 Days",
+      "source": "",
+      "published": "2026-12-15 15:08"
+     },
+     {
+      "title": "Qualcomm Is Down 13% in 2026 as Its Phone Chips Slump. Time to Buy the “Non-Handset Revenue Inflection”?",
+      "source": "",
+      "published": "2026-12-15 13:52"
+     },
+     {
+      "title": "Quest Diagnostics Labs Now Available in the Apple Health App Nationwide",
+      "source": "",
+      "published": "2026-12-15 13:52"
+     },
+     {
+      "title": "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027",
+      "source": "",
+      "published": "2026-12-15 15:35"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-01-28",
+     "recent_reports": [
+      {
+       "date": "2026-11-02",
+       "eps_estimate": 1.98,
+       "eps_reported": 2.1,
+       "surprise_pct": 5.8
+      },
+      {
+       "date": "2026-07-30",
+       "eps_estimate": 1.89,
+       "eps_reported": 2.02,
+       "surprise_pct": 6.74
+      },
+      {
+       "date": "2026-04-30",
+       "eps_estimate": 1.94,
+       "eps_reported": 2.01,
+       "surprise_pct": 3.46
+      },
+      {
+       "date": "2026-01-29",
+       "eps_estimate": 2.67,
+       "eps_reported": 2.84,
+       "surprise_pct": 6.25
+      }
+     ]
+    }
+   },
+   "MSFT": {
+    "headlines": [
+     {
+      "title": "Hyper-Automation Market Forecast to Grow from $16.91 Billion (2026) to $39.40 Billion by 2030, Profiling IBM, Microsoft, UiPath & 12 Other Key Players",
+      "source": "",
+      "published": "2026-12-15 15:09"
+     },
+     {
+      "title": "Microsoft Stock Hits Its Lowest Since July After a Second Outage in 2 Days",
+      "source": "",
+      "published": "2026-12-15 15:08"
+     },
+     {
+      "title": "Accelerating Azure Growth and Copilot Adoption Powered Microsoft Corporation (MSFT) in Q3",
+      "source": "",
+      "published": "2026-12-15 14:56"
+     },
+     {
+      "title": "Generative AI in Healthcare Market Forecast to Grow from $3.3 Billion (2025) to $28.3 Billion by 2032, Profiling Microsoft, Google Cloud, AWS & 7 Other Key Players",
+      "source": "",
+      "published": "2026-12-15 14:48"
+     },
+     {
+      "title": "Mobile Threat Defense Market Forecast to Grow from $3.4 Billion (2025) to $16.1 Billion by 2032, Profiling Microsoft, Check Point, Zimperium & 7 Other Key Players",
+      "source": "",
+      "published": "2026-12-15 14:47"
+     },
+     {
+      "title": "AI in Patient Engagement Market Forecast to Grow from $8.6 Billion (2025) to $30 Billion by 2032, Profiling Microsoft, Innovaccer, Health Catalyst & 7 Other Key Players",
+      "source": "",
+      "published": "2026-12-15 14:46"
+     },
+     {
+      "title": "Email Load Reduction AI Market Forecast to Grow from $2.66 Billion (2026) to $6.95 Billion by 2030, Profiling Microsoft, Google, Abnormal Security & 17 Other Key Players",
+      "source": "",
+      "published": "2026-12-15 14:38"
+     },
+     {
+      "title": "Enterprise Reporting and Query Market Forecast to Grow from $11 Billion (2026) to $16.43 Billion by 2030, Profiling Microsoft, SAP, Qlik & 17 Other Key Players",
+      "source": "",
+      "published": "2026-12-15 14:26"
+     },
+     {
+      "title": "Enterprise Technology and Services Market Forecast to Grow from $1.47 Trillion (2026) to $2.07 Trillion by 2030, Profiling Microsoft, IBM, Accenture & 25 Other Key Players",
+      "source": "",
+      "published": "2026-12-15 14:25"
+     },
+     {
+      "title": "Today’s 63-Year-Olds Hold More Stock Than Pre-Retirees Did Before the 2008 Crash",
+      "source": "",
+      "published": "2026-12-15 14:22"
+     },
+     {
+      "title": "Moloco Appoints Technology Leader Padmasree Warrior as Lead Independent Director",
+      "source": "",
+      "published": "2026-12-15 14:00"
+     },
+     {
+      "title": "Data Center Build-Outs Are “Really Slowing Down” After the Midterms, per Dan Niles. Nvidia Feels It First",
+      "source": "",
+      "published": "2026-12-15 15:04"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-01-27",
+     "recent_reports": [
+      {
+       "date": "2026-10-28",
+       "eps_estimate": 4.72,
+       "eps_reported": 4.89,
+       "surprise_pct": 3.59
+      },
+      {
+       "date": "2026-07-29",
+       "eps_estimate": 4.24,
+       "eps_reported": 4.74,
+       "surprise_pct": 11.81
+      },
+      {
+       "date": "2026-04-29",
+       "eps_estimate": 4.07,
+       "eps_reported": 4.27,
+       "surprise_pct": 4.85
+      },
+      {
+       "date": "2026-01-28",
+       "eps_estimate": 3.92,
+       "eps_reported": 4.14,
+       "surprise_pct": 5.69
+      }
+     ]
+    }
+   },
+   "NVDA": {
+    "headlines": [
+     {
+      "title": "Nvidia stopping shipments of approved AI chips to China: Report",
+      "source": "",
+      "published": "2026-12-15 15:09"
+     },
+     {
+      "title": "Nvidia Lets Amazon Buy Now, Pay in 364 Days",
+      "source": "",
+      "published": "2026-12-15 15:23"
+     },
+     {
+      "title": "Three Stocks That Could Win Big From the AI Boom in 2027",
+      "source": "",
+      "published": "2026-12-15 15:17"
+     },
+     {
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "source": "",
+      "published": "2026-12-15 15:11"
+     },
+     {
+      "title": "Broadcom Is “Taking Some Incremental Share” at Amazon and Google, per an Analyst. Amazon’s Nvidia Order Says Otherwise",
+      "source": "",
+      "published": "2026-12-15 15:08"
+     },
+     {
+      "title": "Data Center Build-Outs Are “Really Slowing Down” After the Midterms, per Dan Niles. Nvidia Feels It First",
+      "source": "",
+      "published": "2026-12-15 15:04"
+     },
+     {
+      "title": "AI GPU Chip Market Forecast to Grow from $288.4 Billion (2026) to $621.7 Billion by 2031, Profiling NVIDIA, AMD, Intel & 17 Other Key Players",
+      "source": "",
+      "published": "2026-12-15 15:02"
+     },
+     {
+      "title": "Generative AI GPU Market Forecast to Grow from $101.97 Billion (2026) to $214.22 Billion by 2031, Profiling NVIDIA, AMD, Intel & 18 Other Key Players",
+      "source": "",
+      "published": "2026-12-15 15:00"
+     },
+     {
+      "title": "U.S. Electronic Components and Semiconductor Manufacturing Industry Forecast to Reach $225.9 Billion by 2033, Profiling NVIDIA, Intel, Qualcomm & 17 Other Key Players",
+      "source": "",
+      "published": "2026-12-15 14:51"
+     },
+     {
+      "title": "Oracle Just Delivered Great News for Nvidia",
+      "source": "",
+      "published": "2026-12-15 14:50"
+     },
+     {
+      "title": "Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Depreciation Bill Is Just Arriving.",
+      "source": "",
+      "published": "2026-12-15 15:20"
+     },
+     {
+      "title": "Warren Buffett Called His Investing Style \"Lethargy Bordering on Sloth.\" All 10 of the S&P 500's Best Days Since 1980 Came During Sell-Offs.",
+      "source": "",
+      "published": "2026-12-15 15:05"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-02-24",
+     "recent_reports": [
+      {
+       "date": "2026-11-17",
+       "eps_estimate": 2.48,
+       "eps_reported": 2.68,
+       "surprise_pct": 8.28
+      },
+      {
+       "date": "2026-08-26",
+       "eps_estimate": 2.09,
+       "eps_reported": 2.22,
+       "surprise_pct": 6.16
+      },
+      {
+       "date": "2026-05-20",
+       "eps_estimate": 1.77,
+       "eps_reported": 1.87,
+       "surprise_pct": 5.54
+      },
+      {
+       "date": "2026-02-25",
+       "eps_estimate": 1.54,
+       "eps_reported": 1.62,
+       "surprise_pct": 5.32
+      }
+     ]
+    }
+   },
+   "AMZN": {
+    "headlines": [
+     {
+      "title": "Anthropic Soars 7% on Lockup Day as Oracle Lifts AI: JPMorgan Sees “A Notable but Temporary Overhang”",
+      "source": "",
+      "published": "2026-12-15 15:25"
+     },
+     {
+      "title": "Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Depreciation Bill Is Just Arriving.",
+      "source": "",
+      "published": "2026-12-15 15:20"
+     },
+     {
+      "title": "Three Stocks That Could Win Big From the AI Boom in 2027",
+      "source": "",
+      "published": "2026-12-15 15:17"
+     },
+     {
+      "title": "Broadcom Is “Taking Some Incremental Share” at Amazon and Google, per an Analyst. Amazon’s Nvidia Order Says Otherwise",
+      "source": "",
+      "published": "2026-12-15 15:08"
+     },
+     {
+      "title": "Amazon brings rapid delivery to hundreds of more markets",
+      "source": "",
+      "published": "2026-12-15 15:00"
+     },
+     {
+      "title": "Buy Amazon Stock Now, Or Wait For The Cash?",
+      "source": "",
+      "published": "2026-12-15 14:34"
+     },
+     {
+      "title": "$10,000 in Amazon Stock vs. $10,000 in Eli Lilly: Which Could Be Worth More by 2030?",
+      "source": "",
+      "published": "2026-12-15 14:17"
+     },
+     {
+      "title": "Nvidia Gives Amazon Nearly a Year to Pay for AI Chips",
+      "source": "",
+      "published": "2026-12-15 14:12"
+     },
+     {
+      "title": "Outdoor Equipped and Vertx mark two years of partnership with 169% year-over-year growth on Amazon in 2026",
+      "source": "",
+      "published": "2026-12-15 14:00"
+     },
+     {
+      "title": "Servers Cost “Three Times More” to Run On-Prem Than Ever, Says AWS’s CEO. Memory Prices Are Amazon’s Sales Pitch",
+      "source": "",
+      "published": "2026-12-15 13:52"
+     },
+     {
+      "title": "Nvidia Lets Amazon Buy Now, Pay in 364 Days",
+      "source": "",
+      "published": "2026-12-15 15:23"
+     },
+     {
+      "title": "Nvidia Stock's New Risk? Customers Owe $81 Billion and Are Paying Slower Than Any Time Since 2022",
+      "source": "",
+      "published": "2026-12-15 13:53"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-02-04",
+     "recent_reports": [
+      {
+       "date": "2026-10-29",
+       "eps_estimate": 1.96,
+       "eps_reported": 1.89,
+       "surprise_pct": -3.47
+      },
+      {
+       "date": "2026-07-30",
+       "eps_estimate": 1.82,
+       "eps_reported": 5.75,
+       "surprise_pct": 215.14
+      },
+      {
+       "date": "2026-04-29",
+       "eps_estimate": 1.65,
+       "eps_reported": 2.78,
+       "surprise_pct": 68.18
+      },
+      {
+       "date": "2026-02-05",
+       "eps_estimate": 1.95,
+       "eps_reported": 1.95,
+       "surprise_pct": 0.22
+      }
+     ]
+    }
+   },
+   "GOOGL": {
+    "headlines": [
+     {
+      "title": "3 Key Reasons to Hold Netflix Stock Despite a 24.5% Decline in 6 Months",
+      "source": "",
+      "published": "2026-12-15 13:53"
+     },
+     {
+      "title": "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027",
+      "source": "",
+      "published": "2026-12-15 15:35"
+     },
+     {
+      "title": "Anthropic Soars 7% on Lockup Day as Oracle Lifts AI: JPMorgan Sees “A Notable but Temporary Overhang”",
+      "source": "",
+      "published": "2026-12-15 15:25"
+     },
+     {
+      "title": "Anthropic Stock Climbs As First IPO lockup Period Expires",
+      "source": "",
+      "published": "2026-12-15 15:25"
+     },
+     {
+      "title": "Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Depreciation Bill Is Just Arriving.",
+      "source": "",
+      "published": "2026-12-15 15:20"
+     },
+     {
+      "title": "Broadcom Is “Taking Some Incremental Share” at Amazon and Google, per an Analyst. Amazon’s Nvidia Order Says Otherwise",
+      "source": "",
+      "published": "2026-12-15 15:08"
+     },
+     {
+      "title": "Microsoft Stock Hits Its Lowest Since July After a Second Outage in 2 Days",
+      "source": "",
+      "published": "2026-12-15 15:08"
+     },
+     {
+      "title": "Data Center Build-Outs Are “Really Slowing Down” After the Midterms, per Dan Niles. Nvidia Feels It First",
+      "source": "",
+      "published": "2026-12-15 15:04"
+     },
+     {
+      "title": "Apple Has $137 Billion It Doesn’t Need",
+      "source": "",
+      "published": "2026-12-15 14:58"
+     },
+     {
+      "title": "Email Load Reduction AI Market Forecast to Grow from $2.66 Billion (2026) to $6.95 Billion by 2030, Profiling Microsoft, Google, Abnormal Security & 17 Other Key Players",
+      "source": "",
+      "published": "2026-12-15 14:38"
+     },
+     {
+      "title": "AI Supercomputer Market Outlook Report 2026-2030 | Capitalize on 20.8% CAGR Against NVIDIA, AMD, Google, AWS and Cerebras",
+      "source": "",
+      "published": "2026-12-15 14:37"
+     },
+     {
+      "title": "Oracle price target cut to $120 as Yorkville Ives flags AI customer concentration",
+      "source": "",
+      "published": "2026-12-15 14:30"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-02-03",
+     "recent_reports": [
+      {
+       "date": "2026-10-28",
+       "eps_estimate": 3.01,
+       "eps_reported": 2.12,
+       "surprise_pct": -29.54
+      },
+      {
+       "date": "2026-07-22",
+       "eps_estimate": 2.9,
+       "eps_reported": 9.11,
+       "surprise_pct": 214.23
+      },
+      {
+       "date": "2026-04-29",
+       "eps_estimate": 2.67,
+       "eps_reported": 5.11,
+       "surprise_pct": 91.59
+      },
+      {
+       "date": "2026-02-04",
+       "eps_estimate": 2.64,
+       "eps_reported": 2.82,
+       "surprise_pct": 7.01
+      }
+     ]
+    }
+   },
+   "META": {
+    "headlines": [
+     {
+      "title": "Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Depreciation Bill Is Just Arriving.",
+      "source": "",
+      "published": "2026-12-15 15:20"
+     },
+     {
+      "title": "Sweetgreen Integrates with Muse for Proactive Agentic Ordering",
+      "source": "",
+      "published": "2026-12-15 14:45"
+     },
+     {
+      "title": "Meta at $700 vs. $750 vs. $800: What Would Your Investment Be Worth?",
+      "source": "",
+      "published": "2026-12-15 13:47"
+     },
+     {
+      "title": "Nvidia Gives Amazon Nearly a Year to Pay for AI Chips",
+      "source": "",
+      "published": "2026-12-15 14:12"
+     },
+     {
+      "title": "Oracle Beats Earnings Estimates as Cloud Revenue Surges 80%",
+      "source": "",
+      "published": "2026-12-15 14:05"
+     },
+     {
+      "title": "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027",
+      "source": "",
+      "published": "2026-12-15 15:35"
+     },
+     {
+      "title": "Nvidia Lets Amazon Buy Now, Pay in 364 Days",
+      "source": "",
+      "published": "2026-12-15 15:23"
+     },
+     {
+      "title": "Data Center Build-Outs Are “Really Slowing Down” After the Midterms, per Dan Niles. Nvidia Feels It First",
+      "source": "",
+      "published": "2026-12-15 15:04"
+     },
+     {
+      "title": "Oracle price target cut to $120 as Yorkville Ives flags AI customer concentration",
+      "source": "",
+      "published": "2026-12-15 14:30"
+     },
+     {
+      "title": "‘I Think This Stock Would Soar’ if Jensen Huang Steps Aside as CEO, Says Jim Cramer. NVIDIA Has Tumbled 24% in a Month. Here’s What It Means for a 65-Year-Old With $200,000 in NVIDIA",
+      "source": "",
+      "published": "2026-12-15 14:19"
+     },
+     {
+      "title": "5 Major Stocks to Buy According to Hedge Funds",
+      "source": "",
+      "published": "2026-12-15 14:12"
+     },
+     {
+      "title": "Hyperscalers “Will Spend a Trillion and a Half Next Year,” per Paul Christopher. Mark It, That’s Great News for Nvidia",
+      "source": "",
+      "published": "2026-12-15 14:06"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-01-27",
+     "recent_reports": [
+      {
+       "date": "2026-10-21",
+       "eps_estimate": 5.42,
+       "eps_reported": 3.83,
+       "surprise_pct": -29.33
+      },
+      {
+       "date": "2026-07-29",
+       "eps_estimate": 7.22,
+       "eps_reported": 6.18,
+       "surprise_pct": -14.42
+      },
+      {
+       "date": "2026-04-29",
+       "eps_estimate": 6.82,
+       "eps_reported": 7.31,
+       "surprise_pct": 7.2
+      },
+      {
+       "date": "2026-01-28",
+       "eps_estimate": 8.22,
+       "eps_reported": 8.88,
+       "surprise_pct": 8.0
+      }
+     ]
+    }
+   },
+   "TSLA": {
+    "headlines": [
+     {
+      "title": "Tesla stock jumps after EU votes to approve Assisted Driving",
+      "source": "",
+      "published": "2026-12-15 12:59"
+     },
+     {
+      "title": "Tesla to launch self-driving cars in Europe as UK gets left behind",
+      "source": "",
+      "published": "2026-12-15 15:24"
+     },
+     {
+      "title": "Stock Market Today: Dow Pressured By Hot Inflation Report; Oracle Lifts These Tech Stocks (Live Coverage)",
+      "source": "",
+      "published": "2026-12-15 15:17"
+     },
+     {
+      "title": "Tesla Rises 4% on Long-Awaited EU Assisted Driving Approval: “The Software Is Ready to Go”",
+      "source": "",
+      "published": "2026-12-15 15:01"
+     },
+     {
+      "title": "Tesla Becomes First Carmaker To Win EU Approval For Self-Driving Software",
+      "source": "",
+      "published": "2026-12-15 14:57"
+     },
+     {
+      "title": "Jim Cramer Says He’d ‘Much Rather Own SpaceX’ Than Tesla. Today Tesla Is Rising 4% After EU States Voted to Approve Its Assisted Driving System",
+      "source": "",
+      "published": "2026-12-15 14:55"
+     },
+     {
+      "title": "Tesla gets green light for assisted driving in all 27 EU countries",
+      "source": "",
+      "published": "2026-12-15 14:12"
+     },
+     {
+      "title": "Sector Update: Consumer Stocks Advancing Pre-Bell Tuesday",
+      "source": "",
+      "published": "2026-12-15 13:52"
+     },
+     {
+      "title": "Bill Ackman Holds Uber Through a 29% Slide—Why George Soros Just Bailed",
+      "source": "",
+      "published": "2026-12-15 13:45"
+     },
+     {
+      "title": "Musk Says Every AI4 Tesla Is “Capable of Being a Robotaxi.” So What’s Cybercab For?",
+      "source": "",
+      "published": "2026-12-15 13:08"
+     },
+     {
+      "title": "Tesla Says ‘Software Is Ready To Go’ After Securing Much-Awaited EU Backing For Assisted Driving Rollout",
+      "source": "",
+      "published": "2026-12-15 12:30"
+     },
+     {
+      "title": "Tesla Hikes Model Y L Price While Rivals Cut Theirs. Is Its Pricing Power Back?",
+      "source": "",
+      "published": "2026-12-15 12:21"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-01-27",
+     "recent_reports": [
+      {
+       "date": "2026-10-21",
+       "eps_estimate": 0.45,
+       "eps_reported": 0.48,
+       "surprise_pct": 6.4
+      },
+      {
+       "date": "2026-07-22",
+       "eps_estimate": 0.54,
+       "eps_reported": 0.33,
+       "surprise_pct": -39.15
+      },
+      {
+       "date": "2026-04-22",
+       "eps_estimate": 0.35,
+       "eps_reported": 0.41,
+       "surprise_pct": 17.15
+      },
+      {
+       "date": "2026-01-28",
+       "eps_estimate": 0.45,
+       "eps_reported": 0.5,
+       "surprise_pct": 10.96
+      }
+     ]
+    }
+   }
+  }
+ }
+}
