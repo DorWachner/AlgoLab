@@ -1,0 +1,818 @@
+{
+ "market": {
+  "score": -0.3,
+  "confidence": 0.4,
+  "reason": "מילות מפתח: 1 חיוביות, 3 שליליות",
+  "key_events": []
+ },
+ "tickers": {
+  "AAPL": {
+   "score": 0.7777777777777778,
+   "confidence": 0.5,
+   "reason": "מילות מפתח: 8 חיוביות, 1 שליליות"
+  },
+  "MSFT": {
+   "score": 0.0,
+   "confidence": 0.5,
+   "reason": "אין כותרות משמעותיות"
+  },
+  "NVDA": {
+   "score": 0.3333333333333333,
+   "confidence": 0.5,
+   "reason": "מילות מפתח: 2 חיוביות, 1 שליליות"
+  },
+  "AMZN": {
+   "score": 1.0,
+   "confidence": 0.5,
+   "reason": "מילות מפתח: 3 חיוביות, 0 שליליות"
+  },
+  "GOOGL": {
+   "score": 0.3333333333333333,
+   "confidence": 0.5,
+   "reason": "מילות מפתח: 2 חיוביות, 1 שליליות"
+  },
+  "META": {
+   "score": 0.5,
+   "confidence": 0.5,
+   "reason": "מילות מפתח: 3 חיוביות, 1 שליליות"
+  },
+  "TSLA": {
+   "score": 1.0,
+   "confidence": 0.5,
+   "reason": "מילות מפתח: 1 חיוביות, 0 שליליות"
+  }
+ },
+ "engine": "keywords",
+ "inputs": {
+  "market": [
+   {
+    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
+    "source": "24/7 Wall St.",
+    "published": "2026-12-16 14:00"
+   },
+   {
+    "title": "The Stock Market Just Flashed a Rare Signal, and History Says It's Clear What Comes Next in 2027 - The Motley Fool",
+    "source": "The Motley Fool",
+    "published": "2026-12-16 09:48"
+   },
+   {
+    "title": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data - Nasdaq",
+    "source": "Nasdaq",
+    "published": "2026-12-15 22:38"
+   },
+   {
+    "title": "Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News - Investor's Business Daily",
+    "source": "Investor's Business Daily",
+    "published": "2026-12-15 21:31"
+   },
+   {
+    "title": "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily",
+    "source": "Investor's Business Daily",
+    "published": "2026-12-15 16:35"
+   },
+   {
+    "title": "US Stock Market Today: S&P 500 Futures Rebound On Fed Tightening And Retail Test - Yahoo Finance",
+    "source": "Yahoo Finance",
+    "published": "2026-12-16 13:12"
+   },
+   {
+    "title": "The Nasdaq Is in Correction Territory, While the S&P 500 and Dow Are Bordering on It -- and History Says None of These Stock Indexes Is Close to a Bottom - Nasdaq",
+    "source": "Nasdaq",
+    "published": "2026-12-16 09:25"
+   },
+   {
+    "title": "S&P 500, Nasdaq set for higher open as AI trade rebounds - Reuters",
+    "source": "Reuters",
+    "published": "2026-12-16 14:03"
+   },
+   {
+    "title": "Is Berkshire Hathaway Still a Better Buy Than an S&P 500 Index Fund for 2027? - Nasdaq",
+    "source": "Nasdaq",
+    "published": "2026-12-16 13:35"
+   },
+   {
+    "title": "This Tiny AI Stock Is Quietly Beating the S&P 500 - Nasdaq",
+    "source": "Nasdaq",
+    "published": "2026-12-16 12:50"
+   },
+   {
+    "title": "Can Stocks Bounce Back in 2027? Here's Where Wall Street Sees the S&P 500 in a Year. - Nasdaq",
+    "source": "Nasdaq",
+    "published": "2026-12-15 20:36"
+   },
+   {
+    "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters",
+    "source": "Reuters",
+    "published": "2026-12-16 14:36"
+   },
+   {
+    "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
+    "source": "The Motley Fool",
+    "published": "2026-12-16 01:00"
+   },
+   {
+    "title": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus - CNBC",
+    "source": "CNBC",
+    "published": "2026-12-16 03:48"
+   },
+   {
+    "title": "Will the Fed raise interest rates this year? Divided economists weigh in - ABC News - Breaking News, Latest News and Videos",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "published": "2026-12-15 10:44"
+   },
+   {
+    "title": "Is the Fed Dot Plot Overdue for an Overhaul in Interest Rate Markets? - www.stonex.com",
+    "source": "www.stonex.com",
+    "published": "2026-12-16 13:48"
+   },
+   {
+    "title": "Higher Interest Rates Would Tighten Financial Conditions. The Economy Can Handle It. - Barron's",
+    "source": "Barron's",
+    "published": "2026-12-16 10:45"
+   },
+   {
+    "title": "The 3 Best Artificial Intelligence (AI) Stocks to Own Alongside Anthropic - Nasdaq",
+    "source": "Nasdaq",
+    "published": "2026-12-15 21:52"
+   },
+   {
+    "title": "Why We Still Like This Global Tech Fund Despite the AI Stocks Selloff - Morningstar",
+    "source": "Morningstar",
+    "published": "2026-12-16 10:48"
+   },
+   {
+    "title": "AI Stocks Have Plunged. Did the AI Bubble Already Pop? Here's What It Means for Investors. - The Motley Fool",
+    "source": "The Motley Fool",
+    "published": "2026-12-16 12:20"
+   },
+   {
+    "title": "AI Stocks To Consider Before the Year Ends - MoneyLion",
+    "source": "MoneyLion",
+    "published": "2026-12-16 13:28"
+   },
+   {
+    "title": "A Once-in-a-Decade Opportunity: 3 AI Stocks to Buy Before 2027 Arrives - The Motley Fool",
+    "source": "The Motley Fool",
+    "published": "2026-12-16 11:00"
+   },
+   {
+    "title": "A Once-in-a-Decade Opportunity: 3 AI Stocks to Buy Before 2027 Arrives - Yahoo Finance",
+    "source": "Yahoo Finance",
+    "published": "2026-12-16 11:20"
+   }
+  ],
+  "tickers": {
+   "AAPL": {
+    "headlines": [
+     {
+      "title": "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
+      "source": "",
+      "published": "2026-12-16 15:13"
+     },
+     {
+      "title": "Apple Announced a Memory Deal With Micron. The Chipmaker's Stock is Soaring.",
+      "source": "",
+      "published": "2026-12-16 15:14"
+     },
+     {
+      "title": "Micron Lands $8.5 Billion Deal With Apple a Day Before Earnings. Is the Stock a Buy?",
+      "source": "",
+      "published": "2026-12-16 14:57"
+     },
+     {
+      "title": "Micron shares climb as Apple signs on for U.S.-made modem memory",
+      "source": "",
+      "published": "2026-12-16 14:56"
+     },
+     {
+      "title": "Micron, Apple Strike $8.5B US-Made Memory Deal, With Production Set For 2028 — MU Stock Surges",
+      "source": "",
+      "published": "2026-12-16 14:55"
+     },
+     {
+      "title": "Can Alphabet Topple Apple's $5 Trillion Market Value by 2030?",
+      "source": "",
+      "published": "2026-12-16 14:50"
+     },
+     {
+      "title": "Apple Stock Faces a New Test as Its $123 Billion Services Business Comes Under Pressure",
+      "source": "",
+      "published": "2026-12-16 14:35"
+     },
+     {
+      "title": "Micron Stock Rallies on $8.5 Billion Apple Deal. Memory Chips Aren’t Just for AI.",
+      "source": "",
+      "published": "2026-12-16 14:35"
+     },
+     {
+      "title": "Artificial Intelligence (AI) PC Market Forecast to Grow from $77.21 Billion (2026) to $176.99 Billion by 2030, Profiling Apple, Lenovo, HP & 17 Other Key Players",
+      "source": "",
+      "published": "2026-12-16 14:28"
+     },
+     {
+      "title": "Micron and Apple Expand Partnership with American-made Memory",
+      "source": "",
+      "published": "2026-12-16 14:15"
+     },
+     {
+      "title": "Ellaworx AI Introduces Ellanet - Secure, Private Network For AI Agents Using Post Quantum Cryptography.",
+      "source": "",
+      "published": "2026-12-16 14:03"
+     },
+     {
+      "title": "Prediction: This Company Will Surpass Apple as the World's Largest in 2027 - The Motley Fool",
+      "source": "The Motley Fool",
+      "published": "2026-12-16 11:45"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-01-28",
+     "recent_reports": [
+      {
+       "date": "2026-11-02",
+       "eps_estimate": 1.98,
+       "eps_reported": 2.1,
+       "surprise_pct": 5.8
+      },
+      {
+       "date": "2026-07-30",
+       "eps_estimate": 1.89,
+       "eps_reported": 2.02,
+       "surprise_pct": 6.74
+      },
+      {
+       "date": "2026-04-30",
+       "eps_estimate": 1.94,
+       "eps_reported": 2.01,
+       "surprise_pct": 3.46
+      },
+      {
+       "date": "2026-01-29",
+       "eps_estimate": 2.67,
+       "eps_reported": 2.84,
+       "surprise_pct": 6.34
+      }
+     ]
+    }
+   },
+   "MSFT": {
+    "headlines": [
+     {
+      "title": "Semantic Knowledge Graphing: Capture the $4.1 Billion Global Market by 2032 - Track AWS, Google, Microsoft, Neo4j, and IBM",
+      "source": "",
+      "published": "2026-12-16 15:06"
+     },
+     {
+      "title": "Speech-to-Speech (S2S) Translation - Global Strategic Business Report 2026: Secure Share of the $874.9M Market by 2032 Against Google, Microsoft, NVIDIA, iFLYTEK and KUDO",
+      "source": "",
+      "published": "2026-12-16 15:02"
+     },
+     {
+      "title": "Speech-to-text API - Global Strategic Business Report 2026: Capitalize on 20.4% CAGR as AWS, Google, Microsoft and Deepgram Drive the Market from $2.1B to $7.8B by 2032",
+      "source": "",
+      "published": "2026-12-16 14:59"
+     },
+     {
+      "title": "Natural Language Processing for Customer Services Market Outlook, 2032 | AWS, Google, IBM, Microsoft, Genesys and Zendesk Dominate",
+      "source": "",
+      "published": "2026-12-16 14:56"
+     },
+     {
+      "title": "Healthcare Agentic AI - Global Strategic Business Report 2026-2032 | Microsoft, NVIDIA, GE HealthCare and Hippocratic AI Dominate",
+      "source": "",
+      "published": "2026-12-16 14:53"
+     },
+     {
+      "title": "Global AI Training Dataset in Healthcare Market to Reach $2.1 Billion by 2032 | AWS, Google, Microsoft, Appen and Scale AI Reshape the Industry",
+      "source": "",
+      "published": "2026-12-16 14:50"
+     },
+     {
+      "title": "IT Operations and Services Management Market Forecast to Grow from $41.29 Billion (2026) to $55.22 Billion by 2030, Profiling ServiceNow, Microsoft, IBM & 17 Other Key Players",
+      "source": "",
+      "published": "2026-12-16 14:41"
+     },
+     {
+      "title": "$10,000 in Microsoft Stock vs. $10,000 in Tesla: Which Could Be Worth More by 2030?",
+      "source": "",
+      "published": "2026-12-16 14:17"
+     },
+     {
+      "title": "Microsoft Stock At $422: Can Your Money Wait Years?",
+      "source": "",
+      "published": "2026-12-16 14:12"
+     },
+     {
+      "title": "Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns",
+      "source": "",
+      "published": "2026-12-16 14:09"
+     },
+     {
+      "title": "OFC 2027 Plenary Unites Pioneers Across Industry and Academia Driving the Next Era of Connectivity",
+      "source": "",
+      "published": "2026-12-16 14:05"
+     },
+     {
+      "title": "Ellaworx AI Introduces Ellanet - Secure, Private Network For AI Agents Using Post Quantum Cryptography.",
+      "source": "",
+      "published": "2026-12-16 14:03"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-01-27",
+     "recent_reports": [
+      {
+       "date": "2026-10-28",
+       "eps_estimate": 4.72,
+       "eps_reported": 4.89,
+       "surprise_pct": 3.59
+      },
+      {
+       "date": "2026-07-29",
+       "eps_estimate": 4.24,
+       "eps_reported": 4.74,
+       "surprise_pct": 11.81
+      },
+      {
+       "date": "2026-04-29",
+       "eps_estimate": 4.07,
+       "eps_reported": 4.27,
+       "surprise_pct": 4.85
+      },
+      {
+       "date": "2026-01-28",
+       "eps_estimate": 3.92,
+       "eps_reported": 4.14,
+       "surprise_pct": 5.69
+      }
+     ]
+    }
+   },
+   "NVDA": {
+    "headlines": [
+     {
+      "title": "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
+      "source": "",
+      "published": "2026-12-16 15:13"
+     },
+     {
+      "title": "Nvidia has shed 51% of its market cap in just 49 trading sessions. What now?",
+      "source": "",
+      "published": "2026-12-16 15:07"
+     },
+     {
+      "title": "Off-peak power: British firm trains giant AI model on off peak GPU capacity",
+      "source": "",
+      "published": "2026-12-16 15:15"
+     },
+     {
+      "title": "Speech-to-Speech (S2S) Translation - Global Strategic Business Report 2026: Secure Share of the $874.9M Market by 2032 Against Google, Microsoft, NVIDIA, iFLYTEK and KUDO",
+      "source": "",
+      "published": "2026-12-16 15:02"
+     },
+     {
+      "title": "Healthcare Agentic AI - Global Strategic Business Report 2026-2032 | Microsoft, NVIDIA, GE HealthCare and Hippocratic AI Dominate",
+      "source": "",
+      "published": "2026-12-16 14:53"
+     },
+     {
+      "title": "Stock Market Today: Dow Falls As Salesforce, UnitedHealth Slide; Anthropic, Nvidia Shares Rally (Live Coverage)",
+      "source": "",
+      "published": "2026-12-16 14:44"
+     },
+     {
+      "title": "Automotive Electronics and Software Market Forecast to Grow from $307.49 Billion (2026) to $407.49 Billion by 2030, Profiling Bosch, Denso, NVIDIA & 20 Other Key Players",
+      "source": "",
+      "published": "2026-12-16 14:43"
+     },
+     {
+      "title": "Jensen Huang Couldn't Save Nvidia's Stock in 2026. Here's What Could in 2027.",
+      "source": "",
+      "published": "2026-12-16 14:35"
+     },
+     {
+      "title": "Checking the pulse of semiconductor ETF performances",
+      "source": "",
+      "published": "2026-12-16 15:01"
+     },
+     {
+      "title": "Can Alphabet Topple Apple's $5 Trillion Market Value by 2030?",
+      "source": "",
+      "published": "2026-12-16 14:50"
+     },
+     {
+      "title": "Nebius Pushed Its $7-9 Billion ARR Target to “Perhaps in February or March,” per Ankur Crawford. Neocloud Delays Keep Spreading",
+      "source": "",
+      "published": "2026-12-16 14:37"
+     },
+     {
+      "title": "‘Immense Market Demand for Advanced Silicon,’ Says TSMC CEO C.C. Wei. Taiwan Semiconductor Just Rose 3% as Goldman Sachs Lifts Its Target to $700",
+      "source": "",
+      "published": "2026-12-16 14:57"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-02-24",
+     "recent_reports": [
+      {
+       "date": "2026-11-17",
+       "eps_estimate": 2.48,
+       "eps_reported": 2.68,
+       "surprise_pct": 8.28
+      },
+      {
+       "date": "2026-08-26",
+       "eps_estimate": 2.09,
+       "eps_reported": 2.22,
+       "surprise_pct": 6.16
+      },
+      {
+       "date": "2026-05-20",
+       "eps_estimate": 1.77,
+       "eps_reported": 1.87,
+       "surprise_pct": 5.54
+      },
+      {
+       "date": "2026-02-25",
+       "eps_estimate": 1.54,
+       "eps_reported": 1.62,
+       "surprise_pct": 5.32
+      }
+     ]
+    }
+   },
+   "AMZN": {
+    "headlines": [
+     {
+      "title": "NYC Delivery Protection Act poised to license, regulate Amazon delivery drivers",
+      "source": "",
+      "published": "2026-12-16 14:45"
+     },
+     {
+      "title": "Beyond GPUs: Amazon's multibillion-dollar bet on laser chips",
+      "source": "",
+      "published": "2026-12-16 12:59"
+     },
+     {
+      "title": "Applied Optoelectronics Is the Real Loser in Amazon’s Multibillion-Dollar Laser Deal With STMicro",
+      "source": "",
+      "published": "2026-12-16 15:02"
+     },
+     {
+      "title": "How Has Amazon Stock's Story Changed?",
+      "source": "",
+      "published": "2026-12-16 14:05"
+     },
+     {
+      "title": "Ellaworx AI Introduces Ellanet - Secure, Private Network For AI Agents Using Post Quantum Cryptography.",
+      "source": "",
+      "published": "2026-12-16 14:03"
+     },
+     {
+      "title": "Amazon's Alexa for Shopping Sells with the Spec Sheet, ReFiBuy Study of 10M Responses Finds",
+      "source": "",
+      "published": "2026-12-16 14:00"
+     },
+     {
+      "title": "Netflix, Amazon and Disney Face Tougher UK Streaming Rules",
+      "source": "",
+      "published": "2026-12-16 13:53"
+     },
+     {
+      "title": "Amazon Books 28 Firm Launches on Relativity’s Rocket. Rocket Lab’s Neutron Has 16 in All",
+      "source": "",
+      "published": "2026-12-16 13:34"
+     },
+     {
+      "title": "STMicroelectronics Wins Multibillion-Dollar Amazon AI Chip Deal",
+      "source": "",
+      "published": "2026-12-16 13:28"
+     },
+     {
+      "title": "XLY ETF: How Much Rides On Amazon And Tesla?",
+      "source": "",
+      "published": "2026-12-16 13:11"
+     },
+     {
+      "title": "AdFury Partners With Duncan & Stone Paper Co., Leading the Brand Into Agentic Ad Creative and Media Optimization Across Channels",
+      "source": "",
+      "published": "2026-12-16 14:00"
+     },
+     {
+      "title": "Cerebras Wins a Positive Call After Three Hyperscaler Deals",
+      "source": "",
+      "published": "2026-12-16 13:41"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-02-04",
+     "recent_reports": [
+      {
+       "date": "2026-10-29",
+       "eps_estimate": 1.96,
+       "eps_reported": 1.89,
+       "surprise_pct": -3.47
+      },
+      {
+       "date": "2026-07-30",
+       "eps_estimate": 1.82,
+       "eps_reported": 5.75,
+       "surprise_pct": 215.14
+      },
+      {
+       "date": "2026-04-29",
+       "eps_estimate": 1.65,
+       "eps_reported": 2.78,
+       "surprise_pct": 68.18
+      },
+      {
+       "date": "2026-02-05",
+       "eps_estimate": 1.95,
+       "eps_reported": 1.95,
+       "surprise_pct": 0.22
+      }
+     ]
+    }
+   },
+   "GOOGL": {
+    "headlines": [
+     {
+      "title": "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
+      "source": "",
+      "published": "2026-12-16 15:13"
+     },
+     {
+      "title": "Semantic Knowledge Graphing: Capture the $4.1 Billion Global Market by 2032 - Track AWS, Google, Microsoft, Neo4j, and IBM",
+      "source": "",
+      "published": "2026-12-16 15:06"
+     },
+     {
+      "title": "Speech-to-Speech (S2S) Translation - Global Strategic Business Report 2026: Secure Share of the $874.9M Market by 2032 Against Google, Microsoft, NVIDIA, iFLYTEK and KUDO",
+      "source": "",
+      "published": "2026-12-16 15:02"
+     },
+     {
+      "title": "Blue Delta Capital Partners backs the former 1901 Group team to recapitalize Premier Cloud and build an AI Factory for the Middle Market",
+      "source": "",
+      "published": "2026-12-16 15:00"
+     },
+     {
+      "title": "Speech-to-text API - Global Strategic Business Report 2026: Capitalize on 20.4% CAGR as AWS, Google, Microsoft and Deepgram Drive the Market from $2.1B to $7.8B by 2032",
+      "source": "",
+      "published": "2026-12-16 14:59"
+     },
+     {
+      "title": "Natural Language Processing for Customer Services Market Outlook, 2032 | AWS, Google, IBM, Microsoft, Genesys and Zendesk Dominate",
+      "source": "",
+      "published": "2026-12-16 14:56"
+     },
+     {
+      "title": "Can Alphabet Topple Apple's $5 Trillion Market Value by 2030?",
+      "source": "",
+      "published": "2026-12-16 14:50"
+     },
+     {
+      "title": "Global AI Training Dataset in Healthcare Market to Reach $2.1 Billion by 2032 | AWS, Google, Microsoft, Appen and Scale AI Reshape the Industry",
+      "source": "",
+      "published": "2026-12-16 14:50"
+     },
+     {
+      "title": "Anthropic Rises 2% on “Fable Next” Rumors: “The Flame of AI Optimism Is Still Burning”",
+      "source": "",
+      "published": "2026-12-16 14:45"
+     },
+     {
+      "title": "Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns",
+      "source": "",
+      "published": "2026-12-16 14:09"
+     },
+     {
+      "title": "Ellaworx AI Introduces Ellanet - Secure, Private Network For AI Agents Using Post Quantum Cryptography.",
+      "source": "",
+      "published": "2026-12-16 14:03"
+     },
+     {
+      "title": "AI Agent Calls to Businesses Jump 158% as Bots Shop for Consumers, Invoca Finds",
+      "source": "",
+      "published": "2026-12-16 14:00"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-02-03",
+     "recent_reports": [
+      {
+       "date": "2026-10-28",
+       "eps_estimate": 3.01,
+       "eps_reported": 2.12,
+       "surprise_pct": -29.54
+      },
+      {
+       "date": "2026-07-22",
+       "eps_estimate": 2.9,
+       "eps_reported": 9.11,
+       "surprise_pct": 214.23
+      },
+      {
+       "date": "2026-04-29",
+       "eps_estimate": 2.67,
+       "eps_reported": 5.11,
+       "surprise_pct": 91.59
+      },
+      {
+       "date": "2026-02-04",
+       "eps_estimate": 2.64,
+       "eps_reported": 2.82,
+       "surprise_pct": 7.01
+      }
+     ]
+    }
+   },
+   "META": {
+    "headlines": [
+     {
+      "title": "Meta Introduces Scroll Break Reminders, Algorithm Controls in US for Teens Using Instagram, Facebook",
+      "source": "",
+      "published": "2026-12-16 14:28"
+     },
+     {
+      "title": "Meta Platforms (META) Rallied on Strong Execution and Growing AI Capabilities",
+      "source": "",
+      "published": "2026-12-16 14:14"
+     },
+     {
+      "title": "Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns",
+      "source": "",
+      "published": "2026-12-16 14:09"
+     },
+     {
+      "title": "‘The SaaS Apocalypse Was Real’: Joseph Carlson Dumps Salesforce, Intuit, Buys $186,000 Worth Of Meta",
+      "source": "",
+      "published": "2026-12-16 13:48"
+     },
+     {
+      "title": "Meta’s Advertising Business Could Deliver a Bigger Surprise Than Its AI Spending",
+      "source": "",
+      "published": "2026-12-16 13:17"
+     },
+     {
+      "title": "Is AI A Bubble? Meta's Cash Has A Clue",
+      "source": "",
+      "published": "2026-12-16 12:33"
+     },
+     {
+      "title": "Hedge Fund Short Participation in Six Magnificent Seven Stocks Hits 2026 Highs Amid AI Sell-Off, According to Data Insights",
+      "source": "",
+      "published": "2026-12-16 14:00"
+     },
+     {
+      "title": "AI Agent Calls to Businesses Jump 158% as Bots Shop for Consumers, Invoca Finds",
+      "source": "",
+      "published": "2026-12-16 14:00"
+     },
+     {
+      "title": "Dow erases 2026 gains: Can a Santa Claus rally save the year?",
+      "source": "",
+      "published": "2026-12-16 13:59"
+     },
+     {
+      "title": "Buy Oracle Under $110: After a 9% Surge, a $638B Backlog Says the 50% Crash Is Over",
+      "source": "",
+      "published": "2026-12-16 13:45"
+     },
+     {
+      "title": "Beyond GPUs: Amazon's multibillion-dollar bet on laser chips",
+      "source": "",
+      "published": "2026-12-16 12:59"
+     },
+     {
+      "title": "Elon Musk says debt crisis is 'already here' for companies building AI. Nvidia flagged the same issue — are you ready?",
+      "source": "",
+      "published": "2026-12-16 12:45"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-01-27",
+     "recent_reports": [
+      {
+       "date": "2026-10-21",
+       "eps_estimate": 5.42,
+       "eps_reported": 3.83,
+       "surprise_pct": -29.33
+      },
+      {
+       "date": "2026-07-29",
+       "eps_estimate": 7.22,
+       "eps_reported": 6.18,
+       "surprise_pct": -14.42
+      },
+      {
+       "date": "2026-04-29",
+       "eps_estimate": 6.66,
+       "eps_reported": 10.44,
+       "surprise_pct": 56.79
+      },
+      {
+       "date": "2026-01-28",
+       "eps_estimate": 8.22,
+       "eps_reported": 8.88,
+       "surprise_pct": 8.0
+      }
+     ]
+    }
+   },
+   "TSLA": {
+    "headlines": [
+     {
+      "title": "Elon Musk says Charlie Munger listed ‘all the ways Tesla would fail,’ and he agreed with one grim warning",
+      "source": "",
+      "published": "2026-12-16 15:07"
+     },
+     {
+      "title": "It Won’t Matter Who Runs GM",
+      "source": "",
+      "published": "2026-12-16 14:54"
+     },
+     {
+      "title": "The House Voted to Keep Chinese Automakers Out “Until at Least 2042.” That’s Great News for Tesla and GM",
+      "source": "",
+      "published": "2026-12-16 14:21"
+     },
+     {
+      "title": "$10,000 in Microsoft Stock vs. $10,000 in Tesla: Which Could Be Worth More by 2030?",
+      "source": "",
+      "published": "2026-12-16 14:17"
+     },
+     {
+      "title": "Hedge Fund Short Participation in Six Magnificent Seven Stocks Hits 2026 Highs Amid AI Sell-Off, According to Data Insights",
+      "source": "",
+      "published": "2026-12-16 14:00"
+     },
+     {
+      "title": "Tesla Stock Rises on Major EU Breakthrough Across 27 Countries",
+      "source": "",
+      "published": "2026-12-16 13:17"
+     },
+     {
+      "title": "XLY ETF: How Much Rides On Amazon And Tesla?",
+      "source": "",
+      "published": "2026-12-16 13:11"
+     },
+     {
+      "title": "Jim Cramer: SpaceX Was “Dead Right to Pass.” Starlink Alone Out-Earned All of Tesla More Than 3x in Q3",
+      "source": "",
+      "published": "2026-12-16 13:09"
+     },
+     {
+      "title": "Elon Musk says debt crisis is 'already here' for companies building AI. Nvidia flagged the same issue — are you ready?",
+      "source": "",
+      "published": "2026-12-16 12:45"
+     },
+     {
+      "title": "What Waits for Tesla CEO Elon Musk on Jan. 3",
+      "source": "",
+      "published": "2026-12-16 12:29"
+     },
+     {
+      "title": "Can Tesla's EU-Wide FSD Approval Fuel Its Growth Ambitions?",
+      "source": "",
+      "published": "2026-12-16 12:26"
+     },
+     {
+      "title": "SpaceX Stock Is at $150 Again and On Track for a 7-Day Win Streak",
+      "source": "",
+      "published": "2026-12-16 12:03"
+     }
+    ],
+    "earnings": {
+     "next_earnings": "2027-01-27",
+     "recent_reports": [
+      {
+       "date": "2026-10-21",
+       "eps_estimate": 0.45,
+       "eps_reported": 0.48,
+       "surprise_pct": 6.4
+      },
+      {
+       "date": "2026-07-22",
+       "eps_estimate": 0.54,
+       "eps_reported": 0.33,
+       "surprise_pct": -39.15
+      },
+      {
+       "date": "2026-04-22",
+       "eps_estimate": 0.35,
+       "eps_reported": 0.41,
+       "surprise_pct": 17.15
+      },
+      {
+       "date": "2026-01-28",
+       "eps_estimate": 0.45,
+       "eps_reported": 0.5,
+       "surprise_pct": 10.96
+      }
+     ]
+    }
+   }
+  }
+ }
+}
