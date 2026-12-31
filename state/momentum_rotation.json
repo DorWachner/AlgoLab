@@ -1,7 +1,7 @@
 {
  "strategy": "momentum_rotation",
  "started": "2026-12-04",
- "last_date": "2026-12-29",
+ "last_date": "2026-12-30",
  "portfolio": {
   "cash": 100000.0,
   "shares": {},
@@ -92,12 +92,17 @@
     "2026-12-29",
     100000.0,
     0.0
+   ],
+   [
+    "2026-12-30",
+    100000.0,
+    0.0
    ]
   ]
  },
  "pending": {
   "weights": {},
   "reasons": {},
-  "decided_on": "2026-12-29"
+  "decided_on": "2026-12-30"
  }
 }
